@@ -35,7 +35,8 @@ This privacy policy may be updated occasionally to reflect changes in app functi
 ## Contact
 If you have any questions or concerns regarding this privacy policy, you can contact us at:
 
-App Owner: Peter Schulz
+Owner: Peter Schulz
+
 Email: peters.frontend@gmail.com
 
 This privacy policy is effective as of 21-11-2024.

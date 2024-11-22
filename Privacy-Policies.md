@@ -1,5 +1,3 @@
-## PRIVACY POLICY
-
 #### 1. Introduction
 Protecting your privacy is important to us. This app is designed to process data exclusively on your device. No personal or other data is transmitted to external servers or third parties.
 

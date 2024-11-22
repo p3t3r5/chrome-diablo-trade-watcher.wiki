@@ -20,7 +20,7 @@ No Transmission: There is no sharing or forwarding of processed data to third pa
 ## Data Security
 Since all data is processed locally on your device, it remains fully under your control. No sensitive information is transmitted or shared externally.
 
-#### External Links
+## External Links
 The app may contain links to the diablo.trade marketplace. We are not responsible for the privacy policies or practices of this external platform. We recommend reviewing Diablo.Trade’s privacy policy.
 
 ## Your Rights
